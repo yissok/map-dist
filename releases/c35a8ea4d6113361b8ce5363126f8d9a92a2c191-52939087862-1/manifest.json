@@ -1,0 +1,33 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1",
+  "app": "map",
+  "global": "__sveltekit_ws4aou",
+  "start": "_app/immutable/entry/start.BgfPL2yv.js",
+  "appEntry": "_app/immutable/entry/app.BG_arEYd.js",
+  "styles": [
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/leaflet.css",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/rendered.css",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/vendor/flatpickr.min.css"
+  ],
+  "scripts": [
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/vendor/browser-console.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-YEXBCWLWG6",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/vendor/jszip.min.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/leaflet.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/vendor/flatpickr.min.js"
+  ],
+  "preloads": [
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/entry/start.BgfPL2yv.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/chunks/entry.DABqFo3S.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/chunks/utils.Bh7UJIqs.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/chunks/index.BwvsiHDr.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/chunks/paths.DqPO8ck_.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/entry/app.BG_arEYd.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/chunks/disclose-version.B2b_C75b.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/chunks/index-client.UTU6z2Df.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/chunks/props.CoQuweBM.js",
+    "https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1/_app/immutable/chunks/store.BO2I6Uev.js"
+  ],
+  "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+}

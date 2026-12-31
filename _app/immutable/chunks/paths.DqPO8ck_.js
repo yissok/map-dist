@@ -1,0 +1,1 @@
+var s;const e=((s=globalThis.__sveltekit_ws4aou)==null?void 0:s.base)??"/map-dist";var a;const t=((a=globalThis.__sveltekit_ws4aou)==null?void 0:a.assets)??"https://yissok.github.io/map-dist/releases/c35a8ea4d6113361b8ce5363126f8d9a92a2c191-52939087862-1";export{t as a,e as b};
